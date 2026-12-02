@@ -1,0 +1,9 @@
+.litewebp-panel{margin:14px auto;max-width:640px;padding:10px 14px;border:1px solid #dcdcde;border-radius:6px;background:#fff;text-align:left}
+.litewebp-head{display:block;cursor:pointer}
+.litewebp-fields{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:10px}
+.litewebp-fields[hidden]{display:none}
+.litewebp-fields label{display:flex;flex-direction:column;font-size:12px;gap:3px}
+.litewebp-fields input[type=number]{width:90px}
+.litewebp-wrap h1 small{font-size:12px;font-weight:400;color:#646970;margin-left:8px}
+.litewebp-bar{height:10px;background:#dcdcde;border-radius:6px;overflow:hidden;max-width:500px}.litewebp-bar span{display:block;height:100%;width:0;background:#2271b1;transition:width .2s}
+.litewebp-ok{color:#00a32a}.litewebp-no{color:#d63638}
